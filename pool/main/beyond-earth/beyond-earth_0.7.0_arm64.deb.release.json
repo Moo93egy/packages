@@ -1,0 +1,11 @@
+{
+  "filename": "beyond-earth_0.7.0_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/beyond-earth_0.7.0_arm64.deb",
+  "sha256": "f0a96f4725caff548a76c96940d5e98e38630f2366c39f5caa33029ed4233b22",
+  "size": 869546,
+  "package": "beyond-earth",
+  "version": "0.7.0",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "Moo93egy@users.noreply.github.com"
+}
